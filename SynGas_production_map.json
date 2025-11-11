@@ -1,0 +1,813 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Exxon Mobil (паровой риформинг)",
+        "method": "Паровой риформинг",
+        "volume": "около 1 млн тонн в год",
+        "price_per_liter": "$0.15-$0.20",
+        "website": "https://www.exxonmobil.com",
+        "marker-color": "#6baefd",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.1315,
+          30.3808
+        ]
+      },
+      "id": 0
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Пермский бассейн (нефть)",
+        "resource_type": "Нефть",
+        "marker-color": "#ff0000",
+        "producer_link": "Exxon Mobil"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.5,
+          31.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -91.1315,
+            30.3808
+          ],
+          [
+            -96.5,
+            31.8
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shell Chemicals (паровой риформинг)",
+        "method": "Паровой риформинг",
+        "volume": "около 1.5 млн тонн в год",
+        "price_per_liter": "$0.12-$0.18",
+        "website": "https://www.shell.com",
+        "marker-color": "#5cb0ff",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3698,
+          29.7604
+        ]
+      },
+      "id": 3
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Eagle Ford Basin (сланцевая нефть)",
+        "resource_type": "Нефть",
+        "marker-color": "#ff0000",
+        "producer_link": "Shell Chemicals"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98,
+          28
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.7604
+          ],
+          [
+            -98,
+            28
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "SASOL (газификация угля)",
+        "method": "Газификация угля",
+        "volume": "около 1.2 млн тонн в год",
+        "price_per_liter": "$0.18-$0.25",
+        "website": "https://www.sasol.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0436,
+          -26.2041
+        ]
+      },
+      "id": 6
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Witbank Mining Complex (уголь)",
+        "resource_type": "Уголь",
+        "marker-color": "#000000",
+        "producer_link": "SASOL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1667,
+          -26.1667
+        ]
+      },
+      "id": 7
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.0436,
+            -26.2041
+          ],
+          [
+            29.1667,
+            -26.1667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "BASF SE (паровой риформинг)",
+        "method": "Паровой риформинг",
+        "volume": "около 800 тыс. тонн в год",
+        "price_per_liter": "$0.14-$0.20",
+        "website": "https://www.basf.com",
+        "marker-color": "#76adfc",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4419,
+          49.4478
+        ]
+      },
+      "id": 9
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Ruhr Basin (газ)",
+        "resource_type": "Природный газ",
+        "marker-color": "#0000ff",
+        "producer_link": "BASF SE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5,
+          51.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4419,
+            49.4478
+          ],
+          [
+            6.5,
+            51.5
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Woodside Petroleum (паровой риформинг)",
+        "method": "Паровой риформинг",
+        "volume": "около 600 тыс. тонн в год",
+        "price_per_liter": "$0.15-$0.22",
+        "website": "https://www.woodsideenergy.com",
+        "marker-color": "#6baefd",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.6333,
+          -20.3833
+        ]
+      },
+      "id": 12
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Carnarvon Basin (нефть и газ)",
+        "resource_type": "Нефть и газ",
+        "marker-color": "#ffa500",
+        "producer_link": "Woodside Petroleum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114,
+          -21
+        ]
+      },
+      "id": 13
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.6333,
+            -20.3833
+          ],
+          [
+            114,
+            -21
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saudi Aramco (паровой риформинг)",
+        "method": "Паровой риформинг",
+        "volume": "около 2 млн тонн в год",
+        "price_per_liter": "$0.10-$0.15",
+        "website": "https://www.saudiaramco.com",
+        "marker-color": "#6baefd",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.5308,
+          26.2389
+        ]
+      },
+      "id": 15
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Eastern Saudi Arabia (нефть)",
+        "resource_type": "Нефть",
+        "marker-color": "#ff0000",
+        "producer_link": "Saudi Aramco"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50,
+          26
+        ]
+      },
+      "id": 16
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            49.5308,
+            26.2389
+          ],
+          [
+            50,
+            26
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "China Shenhua Coal to Liquid & Chemical Co., Ltd. (газификация угля)",
+        "method": "Газификация угля",
+        "volume": "около 1.8 млн тонн в год",
+        "price_per_liter": "$0.17-$0.24",
+        "website": "http://www.shenhua.cc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.65,
+          39.63
+        ]
+      },
+      "id": 18
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Ordos Region (уголь)",
+        "resource_type": "Уголь",
+        "marker-color": "#000000",
+        "producer_link": "China Shenhua"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.5,
+          39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.65,
+            39.63
+          ],
+          [
+            109.5,
+            39
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Petrobras (частичное окисление)",
+        "method": "Частичное окисление",
+        "volume": "около 400 тыс. тонн в год",
+        "price_per_liter": "$0.16-$0.22",
+        "website": "https://www.petrobras.com.br",
+        "marker-color": "#38ff7e",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.2097,
+          -22.9068
+        ]
+      },
+      "id": 21
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Campos Basin (нефть)",
+        "resource_type": "Нефть",
+        "marker-color": "#ff0000",
+        "producer_link": "Petrobras"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -40,
+          -23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -43.2097,
+            -22.9068
+          ],
+          [
+            -40,
+            -23
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Reliance Industries Limited (паровой риформинг)",
+        "method": "Паровой риформинг",
+        "volume": "около 1.2 млн тонн в год",
+        "price_per_liter": "$0.13-$0.19",
+        "website": "https://www.relianceindustries.com",
+        "marker-color": "#6baefd",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8777,
+          19.076
+        ]
+      },
+      "id": 24
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Cambay Basin (нефть)",
+        "resource_type": "Нефть",
+        "marker-color": "#ff0000",
+        "producer_link": "Reliance Industries"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73,
+          22
+        ]
+      },
+      "id": 25
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.8777,
+            19.076
+          ],
+          [
+            73,
+            22
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yankuang Group Corporation (газификация угля)",
+        "method": "Газификация угля",
+        "volume": "около 1 млн тонн в год",
+        "price_per_liter": "$0.18-$0.25",
+        "website": "http://www.ykgroup.cn"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3974,
+          39.9075
+        ]
+      },
+      "id": 27
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Province of Shandong (уголь)",
+        "resource_type": "Уголь",
+        "marker-color": "#000000",
+        "producer_link": "Yankuang Group"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118,
+          36
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            116.3974,
+            39.9075
+          ],
+          [
+            118,
+            36
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "StatoilHydro (паровой риформинг)",
+        "method": "Паровой риформинг",
+        "volume": "около 700 тыс. тонн в год",
+        "price_per_liter": "$0.14-$0.20",
+        "website": "https://www.equinor.com",
+        "marker-color": "#6baefd",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7341,
+          60.3913
+        ]
+      },
+      "id": 30
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: North Sea (газ)",
+        "resource_type": "Природный газ",
+        "marker-color": "#0000ff",
+        "producer_link": "StatoilHydro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2,
+          59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.7341,
+            60.3913
+          ],
+          [
+            2,
+            59
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Air Products & Chemicals Inc. (паровой риформинг)",
+        "method": "Паровой риформинг",
+        "volume": "около 900 тыс. тонн в год",
+        "price_per_liter": "$0.15-$0.21",
+        "website": "https://www.airproducts.com",
+        "marker-color": "#6baefd",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3576,
+          40.2863
+        ]
+      },
+      "id": 33
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Marcellus Formation (сланцевая нефть)",
+        "resource_type": "Нефть",
+        "marker-color": "#ff0000",
+        "producer_link": "Air Products"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78,
+          41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75.3576,
+            40.2863
+          ],
+          [
+            -78,
+            41
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Linde AG (паровой риформинг)",
+        "method": "Паровой риформинг",
+        "volume": "около 1.1 млн тонн в год",
+        "price_per_liter": "$0.13-$0.19",
+        "website": "https://www.linde.com",
+        "marker-color": "#6baefd",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5619,
+          48.1351
+        ]
+      },
+      "id": 36
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Lower Rhine Basin (газ)",
+        "resource_type": "Природный газ",
+        "marker-color": "#0000ff",
+        "producer_link": "Linde AG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5,
+          51.5
+        ]
+      },
+      "id": 37
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.5619,
+            48.1351
+          ],
+          [
+            6.5,
+            51.5
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Teva Pharmaceutical Industries (паровой риформинг)",
+        "method": "Паровой риформинг",
+        "volume": "около 500 тыс. тонн в год",
+        "price_per_liter": "$0.16-$0.22",
+        "website": "https://www.teva.com",
+        "marker-color": "#6baefd",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8023,
+          32.0853
+        ]
+      },
+      "id": 39
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Israel Oil Fields (нефть)",
+        "resource_type": "Нефть",
+        "marker-color": "#ff0000",
+        "producer_link": "Teva Pharmaceutical"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.5,
+          31.5
+        ]
+      },
+      "id": 40
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.8023,
+            32.0853
+          ],
+          [
+            34.5,
+            31.5
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "UOP LLC (паровой риформинг)",
+        "method": "Паровой риформинг",
+        "volume": "около 1 млн тонн в год",
+        "price_per_liter": "$0.14-$0.20",
+        "website": "https://www.uop.com",
+        "marker-color": "#6baefd",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.9065,
+          41.8781
+        ]
+      },
+      "id": 42
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Сырье: Lake Michigan Area (нефтеносные слои)",
+        "resource_type": "Нефть",
+        "marker-color": "#ff0000",
+        "producer_link": "UOP LLC"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.5,
+          42
+        ]
+      },
+      "id": 43
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -87.9065,
+            41.8781
+          ],
+          [
+            -87.5,
+            42
+          ]
+        ]
+      }
+    }
+  ]
+}
